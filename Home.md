@@ -1,3 +1,6 @@
+### Terms Of service
+
+
 Introduction
 Welcome to modmail By using our Modmail bot on Discord , you agree to be bound by these Terms of Service . If you do not agree with these Terms, please do not use the Service.
 
