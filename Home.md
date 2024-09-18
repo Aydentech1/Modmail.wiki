@@ -1,4 +1,4 @@
-### Terms Of service
+### **Terms Of service**
 
 
 Introduction
@@ -48,7 +48,7 @@ If you have any questions or concerns about these Terms, please contact us at vi
 Last update: Tuesday, August 6, 2024
 
 
-### Privacy policy
+### **Privacy policy**
 
 
 Introduction
