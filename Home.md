@@ -46,3 +46,51 @@ We may update these Terms from time to time. Changes will be posted on this page
 If you have any questions or concerns about these Terms, please contact us at via the modmail bot.
 
 Last update: Tuesday, August 6, 2024
+
+
+### Privacy policy
+
+
+Introduction
+Welcome to model line support bot Privacy policy This Privacy Policy outlines how we collect, use, and protect your information when you use our Modmail bot on Discord .
+
+Information We Collect
+
+User Information
+Discord User ID: When you send a message to our Modmail bot, your Discord User ID is collected to identify you.
+Messages: The content of the messages you send through the Modmail bot is stored to facilitate communication.
+
+Server Information
+Server ID: The ID of the server where the Modmail bot is used is logged to keep track of the bot's usage.
+Channel Information: Information about the channels where the Modmail bot is active may be logged for organizational purposes.
+
+How We Use Your Information
+Facilitating Communication: The primary purpose of collecting your information is to facilitate communication between you and the server's moderators or administrators.
+Improving Service: We may analyze the data to improve the functionality and efficiency of the bot.
+Support and Troubleshooting: Information may be used to provide support and troubleshoot issues with the bot.
+
+Data Storage and Security
+Data Storage: Messages and other related data are stored securely in databases or systems managed by us or our third-party providers.
+Data Retention: We retain your information for as long as necessary to provide the Service or as required by law.
+Security: We implement industry-standard security measures to protect your data from unauthorized access, alteration, or destruction.
+
+Data Sharing
+We do not sell, trade, or otherwise transfer your personal information to outside parties, except:
+
+With your consent.
+
+To comply with legal obligations.
+To enforce our policies.
+To protect our rights or the rights of others.
+User Rights
+
+You have the right to:
+
+Access the information we have about you.
+Request deletion of your data (subject to legal and operational constraints).
+Request correction of any inaccuracies in your data.
+Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date. Continued use of the bot after such changes constitutes your consent to those changes.
+
+Contact Us
+If you have any questions about this Privacy Policy or your data, please contact us via the modmail bot.
